@@ -16,8 +16,8 @@ Data
 Connection --> Request
 * From username
 * To username
-* Status = Confirmed or Request state
-* Access_Level or Tags
+* Accepted = true=Confirmed, false=Unconfirmed
+* Access_Level or Tags (not yet developed)
 
 **LOCAL STUFF**
 
