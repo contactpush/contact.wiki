@@ -14,9 +14,10 @@ Data
 * Data
 
 Connection --> Request
-* From username
-* To username
-* Accepted = true=Confirmed, false=Unconfirmed
+* From - username
+* To - username
+* Accepted - true=Confirmed, false=Unconfirmed
+* From Name - Display name of person making request
 * Access_Level or Tags (not yet developed)
 
 **LOCAL STUFF**
