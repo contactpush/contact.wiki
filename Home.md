@@ -6,21 +6,34 @@ Welcome to the contact wiki!
 User
 * Username
 * auth related stuff, if we validate using Google
+* ContactInfo - Pointer<ContactInfo> (a link to the user's ContactInfo)
+* contacts - Relation<ContactInfo> (a link to a list of ContactInfo records that have been approved by each ContactInfo owner). This represent the user's address book.  Records are added when a `Request` is approved.  Records are removed when a user revokes the `Request` (this feature has not been developed yet).
 
-Data
-* Username
-* Access_Level??? Tags separated by bars?
-* Type (email, phone)
-* Data
+ContactInfo
+* UserId
+* Name
+* FirstName
+* MiddleName
+* LastName
+* AddressType
+* Address
+* SocialProfileType
+* SocialProfile
+* EmailType
+* Email
+* PhoneType
+* Phone
+* ProfileImage
+* Company
 
-Connection --> Request
-* From - username
-* To - username
-* Accepted - true=Confirmed, false=Unconfirmed
-* From Name - Display name of person making request
+Request
+* from - username
+* to - username
+* accepted - true=Confirmed, false=Unconfirmed
+* fromUser - Pointer<ContactInfo> (a link to the from user's contact info)
 * Access_Level or Tags (not yet developed)
 
-**LOCAL STUFF**
+**LOCAL STUFF** (not yet developed)
 
 Local Request
 * Local contact identifier
