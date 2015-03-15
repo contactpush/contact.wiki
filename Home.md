@@ -4,6 +4,7 @@ Welcome to the contact wiki!
 **SERVER STUFF**
 
 **User**
+***
 * username
 * auth related stuff, if we validate using Google (not yet developed)
 * ContactInfo - `Pointer<ContactInfo>` (a link to the user's `ContactInfo`)
