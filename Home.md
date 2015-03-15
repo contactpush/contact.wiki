@@ -1,6 +1,6 @@
 Welcome to the contact wiki!
 
-## Schema
+# Schema
 
 ## SERVER STUFF
 ### User
