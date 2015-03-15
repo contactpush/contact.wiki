@@ -3,7 +3,7 @@ Welcome to the contact wiki!
 ## Schema
 **SERVER STUFF**
 
-**User**
+## User
 ***
 * username
 * auth related stuff, if we validate using Google (not yet developed)
