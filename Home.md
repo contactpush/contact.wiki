@@ -11,6 +11,7 @@ Welcome to the contact wiki!
 * contacts - `Relation<ContactInfo>` (a link to a list of `ContactInfo` records that have been approved by each ContactInfo owner). This represent the user's address book.  Records are added when a `Request` is approved.  Records are removed when a user revokes the `Request` (this feature has not been developed yet).
 
 **ContactInfo**
+***
 * UserId
 * Name
 * FirstName
@@ -28,6 +29,7 @@ Welcome to the contact wiki!
 * Company
 
 **Request**
+***
 * from - username
 * to - username
 * accepted - true=Confirmed, false=Unconfirmed
